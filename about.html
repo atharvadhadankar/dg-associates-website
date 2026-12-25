@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | D&G Associates</title>
+
+<style>
+:root {
+  --purple: #302238;
+  --green: #285337;
+  --green-light: #a9c89a;
+  --cream: #faf8f4;
+  --white: #fff;
+  --text: #302638;
+  --muted: #706875;
+  --border: #e5dfd9;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: Arial, sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.7;
+}
+a { text-decoration:none; color:inherit; }
+
+.topbar {
+  background:var(--purple);
+  color:white;
+  padding:9px 7%;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+  font-size:12px;
+}
+
+.navbar {
+  background:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:22px;
+  flex-wrap:wrap;
+  border-bottom:1px solid var(--border);
+}
+
+.brand {
+  font-family:Georgia,serif;
+  color:var(--purple);
+  font-size:30px;
+  font-weight:bold;
+  white-space:nowrap;
+  line-height:1.1;
+}
+.brand span { color:var(--green); }
+.brand small {
+  display:block;
+  font-family:Arial,sans-serif;
+  font-size:9px;
+  letter-spacing:3px;
+  text-align:center;
+  margin-top:6px;
+}
+
+.navlinks {
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  font-family:Georgia,serif;
+  font-size:14px;
+}
+.navlinks a:hover { color:var(--green); }
+
+.nav-button {
+  background:var(--green);
+  color:white;
+  padding:11px 18px;
+  border-radius:4px;
+  font-size:13px;
+}
+
+.page-hero {
+  padding:90px 8%;
+  color:white;
+  background:
+    linear-gradient(90deg,rgba(37,27,44,.96),rgba(48,34,56,.80)),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85") center/cover;
+}
+
+.eyebrow {
+  color:var(--green-light);
+  font-size:12px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  font-weight:bold;
+  margin-bottom:15px;
+}
+
+.page-hero h1 {
+  font-family:Georgia,serif;
+  font-weight:normal;
+  font-size:clamp(40px,6vw,62px);
+  line-height:1.15;
+  max-width:700px;
+}
+.page-hero p {
+  color:#eee9f0;
+  max-width:600px;
+  margin-top:18px;
+}
+
+.section { padding:75px 8%; }
+
+.intro {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+
+.intro img {
+  width:100%;
+  height:350px;
+  object-fit:cover;
+  border-radius:5px;
+}
+
+.intro h2, .section-title {
+  font-family:Georgia,serif;
+  color:var(--purple);
+  font-size:37px;
+  line-height:1.2;
+  font-weight:normal;
+  margin-bottom:18px;
+}
+.intro p { color:var(--muted); margin-bottom:15px; }
+
+.approach {
+  background:#edf1e9;
+  text-align:center;
+}
+.approach-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:35px;
+}
+.approach-card {
+  background:white;
+  padding:30px 22px;
+  border:1px solid var(--border);
+  border-radius:5px;
+}
+.approach-card .number {
+  font-family:Georgia,serif;
+  font-size:30px;
+  color:var(--green);
+}
+.approach-card h3 {
+  font-family:Georgia,serif;
+  color:var(--purple);
+  font-size:21px;
+  margin:10px 0;
+}
+.approach-card p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.closing {
+  background:var(--purple);
+  color:white;
+  text-align:center;
+  padding:65px 8%;
+}
+.closing h2 {
+  font-family:Georgia,serif;
+  font-size:36px;
+  font-weight:normal;
+}
+.closing p {
+  color:#e7dfea;
+  margin:12px auto 24px;
+  max-width:600px;
+}
+.button {
+  display:inline-block;
+  background:var(--green-light);
+  color:var(--purple);
+  padding:12px 23px;
+  font-weight:bold;
+  border-radius:3px;
+  font-size:13px;
+}
+
+.footer {
+  background:#211728;
+  color:#e8e1e9;
+  padding:28px 7%;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:18px;
+  font-size:12px;
+}
+
+@media(max-width:800px) {
+  .intro { grid-template-columns:1fr; }
+  .approach-grid { grid-template-columns:1fr; }
+}
+@media(max-width:600px) {
+  .navbar { padding:18px 5%; }
+  .brand { font-size:25px; }
+  .navlinks { gap:12px; font-size:12px; }
+  .nav-button { display:none; }
+  .page-hero { padding:65px 6%; }
+  .section { padding:50px 6%; }
+  .intro h2 { font-size:31px; }
+  .footer { flex-direction:column; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span>⌖ Vadodara, Gujarat, India</span>
+  <span>TAXATION · ACCOUNTING · FINANCIAL CONSULTANCY</span>
+</div>
+
+<header class="navbar">
+  <a href="index.html" class="brand">
+    D<span>&</span>G ASSOCIATES
+    <small>FINANCIAL & TAX CONSULTANCY</small>
+  </a>
+
+  <nav class="navlinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Our Services</a>
+    <a href="partners.html">Our Partners</a>
+    <a href="insights.html">Insights & Updates</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <a href="contact.html" class="nav-button">Get in Touch →</a>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="eyebrow">About D&G Associates</div>
+  <h1>Understanding finances. Building clarity.</h1>
+  <p>
+    A professional approach to taxation, accounting
+    and financial consultancy, centred around
+    clarity and practical support.
+  </p>
+</section>
+
+<section class="section intro">
+
+  <div>
+    <div class="eyebrow" style="color:#285337">
+      Who We Are
+    </div>
+
+    <h2>A practical approach to financial consultancy.</h2>
+
+    <p>
+      D&G Associates is a financial and tax consultancy
+      firm based in Vadodara, Gujarat.
+    </p>
+
+    <p>
+      We focus on helping individuals and businesses
+      navigate their taxation, accounting and financial
+      requirements through a clear and organised approach.
+    </p>
+
+    <p>
+      Our objective is to make financial processes easier
+      to understand and manage, while providing attentive
+      support based on each client's requirements.
+    </p>
+  </div>
+
+  <img
+    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+    alt="Professional office workspace">
+</section>
+
+<section class="section approach">
+
+  <div class="eyebrow" style="color:#285337">
+    Our Philosophy
+  </div>
+
+  <h2 class="section-title">What guides our approach.</h2>
+
+  <div class="approach-grid">
+
+    <div class="approach-card">
+      <div class="number">01</div>
+      <h3>Clarity</h3>
+      <p>
+        Making financial and taxation matters
+        easier to understand through clear communication.
+      </p>
+    </div>
+
+    <div class="approach-card">
+      <div class="number">02</div>
+      <h3>Attention to Detail</h3>
+      <p>
+        Approaching every requirement with care,
+        organisation and attention to detail.
+      </p>
+    </div>
+
+    <div class="approach-card">
+      <div class="number">03</div>
+      <h3>Practical Support</h3>
+      <p>
+        Focusing on practical assistance that
+        addresses the financial requirements of clients.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="closing">
+  <h2>Clarity matters.</h2>
+  <p>
+    Every financial decision deserves a thoughtful
+    and informed approach. Let's connect.
+  </p>
+  <a href="contact.html" class="button">Contact Us →</a>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div>
+    <strong>D&G ASSOCIATES</strong><br>
+    Financial & Tax Consultancy
+  </div>
+  <div>Vadodara, Gujarat, India</div>
+  <div>© 2026 D&G Associates. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
