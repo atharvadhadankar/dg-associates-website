@@ -4,363 +4,445 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="D&G Associates, Vadodara - Taxation, GST, accounting and financial consultancy services.">
-<title>D&G Associates | Tax & Financial Consultancy</title>
+<title>D&G Associates | Financial & Tax Consultancy</title>
+<meta name="description" content="Taxation, GST, accounting and financial consultancy in Vadodara, Gujarat.">
 
 <style>
 :root {
-  --purple: #39265c;
-  --deep: #24163d;
-  --green: #477b52;
-  --gold: #c6a76b;
-  --light: #f7f7f5;
-  --text: #292631;
-  --muted: #777480;
+  --purple: #302238;
+  --purple-soft: #493550;
+  --green: #285337;
+  --green-light: #a9c89a;
+  --cream: #faf8f4;
+  --white: #fff;
+  --text: #302638;
+  --muted: #706875;
+  --border: #e5dfd9;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
+* { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Arial, sans-serif;
   color: var(--text);
-  line-height: 1.7;
-  background: white;
+  background: var(--cream);
+  line-height: 1.6;
+}
+a { text-decoration: none; color: inherit; }
+
+.topbar {
+  background: var(--purple);
+  color: white;
+  padding: 9px 7%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  letter-spacing: .5px;
 }
 
-header {
-  background: white;
+.navbar {
+  background: var(--white);
   padding: 18px 7%;
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #eee;
-  position: sticky;
-  top: 0;
-  z-index: 10;
+  align-items: center;
+  gap: 22px;
+  border-bottom: 1px solid var(--border);
 }
 
 .brand {
   color: var(--purple);
-  font-size: 25px;
-  font-weight: 800;
-  letter-spacing: 1px;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: bold;
+  white-space: nowrap;
+  line-height: 1.1;
 }
-
 .brand span { color: var(--green); }
-
 .brand small {
   display: block;
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: var(--muted);
-  font-weight: normal;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-align: center;
+  margin-top: 6px;
 }
 
-nav {
+.navlinks {
   display: flex;
-  gap: 22px;
+  align-items: center;
+  gap: 23px;
+  flex-wrap: wrap;
+  font-family: Georgia, serif;
+  font-size: 14px;
 }
+.navlinks a:hover { color: var(--green); }
 
-nav a {
-  text-decoration: none;
-  color: var(--text);
+.nav-button {
+  background: var(--green);
+  color: white;
+  padding: 12px 19px;
+  border-radius: 4px;
+  white-space: nowrap;
   font-size: 13px;
-  font-weight: 600;
 }
-
-nav a:hover { color: var(--green); }
 
 .hero {
-  background: linear-gradient(120deg, var(--deep), var(--purple));
+  min-height: 385px;
+  display: flex;
+  align-items: center;
+  padding: 55px 7%;
   color: white;
-  padding: 110px 8%;
-  text-align: center;
+  background:
+    linear-gradient(90deg, rgba(37,27,44,.98) 0%, rgba(48,34,56,.90) 42%, rgba(48,34,56,.08) 100%),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=85") center 45% / cover;
 }
 
+.hero-content { max-width: 650px; }
+
 .eyebrow {
-  color: #d9c18e;
+  color: var(--green-light);
   text-transform: uppercase;
-  letter-spacing: 3px;
   font-size: 12px;
-  margin-bottom: 20px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 15px;
 }
 
 .hero h1 {
-  font-size: clamp(34px, 6vw, 58px);
-  line-height: 1.2;
-  max-width: 850px;
-  margin: auto;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: clamp(43px, 6vw, 68px);
+  line-height: 1.05;
+  margin-bottom: 20px;
 }
+.hero h1 span { color: var(--green-light); }
 
 .hero p {
-  color: #e6e0ee;
-  max-width: 650px;
-  margin: 22px auto 30px;
+  max-width: 540px;
+  font-size: 17px;
+  color: #f1edf2;
+  margin-bottom: 25px;
 }
 
-.btn {
+.primary-button {
   display: inline-block;
-  background: var(--green);
-  color: white;
-  padding: 13px 26px;
-  text-decoration: none;
-  border-radius: 4px;
+  padding: 13px 24px;
+  background: var(--green-light);
+  color: #1f2b20;
   font-weight: bold;
-  font-size: 14px;
+  border-radius: 3px;
+  font-size: 13px;
 }
 
-.btn:hover { background: #356540; }
+.section { padding: 52px 7%; }
 
-section { padding: 75px 8%; }
-
-.section-title {
+.section-heading {
   text-align: center;
-  margin-bottom: 40px;
+  margin-bottom: 26px;
 }
-
-.section-title h2 {
+.section-heading .eyebrow {
+  color: var(--green);
+  margin-bottom: 5px;
+}
+.section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(29px, 4vw, 39px);
+  font-weight: normal;
   color: var(--purple);
-  font-size: 32px;
-  margin-bottom: 8px;
+  line-height: 1.2;
 }
-
-.section-title p { color: var(--muted); }
-
-.about {
-  background: var(--light);
-  text-align: center;
+.section-heading p {
+  color: var(--muted);
+  margin-top: 6px;
+  font-size: 15px;
 }
-
-.about-content {
-  max-width: 780px;
-  margin: auto;
-}
-
-.about-content p { margin-bottom: 15px; }
 
 .services-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  gap: 13px;
 }
 
-.service {
-  padding: 28px 22px;
-  border: 1px solid #e9e6ed;
-  border-radius: 7px;
-  background: white;
-  transition: transform .2s, box-shadow .2s;
+.service-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 20px;
+  transition: .2s;
 }
-
-.service:hover {
+.service-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 25px #24163d12;
+  border-color: var(--green);
+}
+.service-icon {
+  font-size: 29px;
+  color: var(--green);
+  margin-bottom: 8px;
+}
+.service-card small {
+  color: var(--green);
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.4px;
+}
+.service-card h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  color: var(--purple);
+  margin: 7px 0;
+}
+.service-card p {
+  color: var(--muted);
+  font-size: 13px;
 }
 
-.service .symbol {
-  font-size: 28px;
-  color: var(--green);
+.about {
+  display: grid;
+  grid-template-columns: 38% 1fr 23%;
+  align-items: center;
+  gap: 30px;
+  padding: 45px 0;
+  background: var(--white);
+}
+
+.about-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.about-copy { padding: 15px 0; }
+.about-copy .eyebrow { color: var(--green); }
+.about-copy h2 {
+  font-family: Georgia, serif;
+  color: var(--purple);
+  font-size: 32px;
+  font-weight: normal;
+  line-height: 1.2;
   margin-bottom: 12px;
 }
-
-.service h3 {
-  color: var(--purple);
-  font-size: 18px;
-  margin-bottom: 9px;
-}
-
-.service p {
+.about-copy p {
   color: var(--muted);
   font-size: 14px;
+  margin-bottom: 15px;
 }
+.text-link {
+  color: var(--green);
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.motto {
+  border-left: 1px solid var(--border);
+  padding: 20px;
+  text-align: center;
+}
+.motto .symbol {
+  color: var(--green);
+  font-size: 45px;
+}
+.motto h3 {
+  color: var(--purple);
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-style: italic;
+  font-weight: normal;
+}
+.motto p { font-size: 14px; color: var(--muted); }
 
 .partners {
-  background: var(--light);
   text-align: center;
+  padding: 55px 7%;
 }
-
-.partner-note {
+.partners p {
+  color: var(--muted);
   max-width: 650px;
   margin: auto;
-  color: var(--muted);
 }
+.partners .text-link { display: inline-block; margin-top: 15px; }
 
 .contact {
-  background: var(--deep);
+  background: var(--purple);
   color: white;
+  padding: 55px 7%;
   text-align: center;
 }
-
 .contact h2 {
-  font-size: 32px;
-  margin-bottom: 12px;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 35px;
 }
+.contact p { color: #e5dce8; margin: 10px 0 22px; }
 
-.contact p {
-  color: #e0d9e9;
-  margin: 8px auto;
-}
-
-.contact .btn {
-  margin-top: 22px;
-  background: var(--gold);
-  color: var(--deep);
-}
-
-footer {
-  background: #170f27;
-  color: #c8c1d0;
-  text-align: center;
-  padding: 22px 10px;
+.footer {
+  background: #211728;
+  color: #e8e1e9;
+  padding: 27px 7%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
   font-size: 12px;
 }
+.footer strong { color: white; }
 
-@media(max-width: 750px) {
-  header {
-    flex-direction: column;
-    gap: 14px;
-  }
+@media(max-width: 950px) {
+  .navbar { flex-wrap: wrap; }
+  .navlinks { order: 3; width: 100%; }
+  .about { grid-template-columns: 1fr 1fr; padding: 30px 5%; }
+  .about-image { height: 240px; }
+  .motto { grid-column: 1 / -1; border-left: 0; }
+}
 
-  nav {
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px 18px;
-  }
-
-  .hero { padding: 75px 7%; }
-
-  section { padding: 55px 7%; }
-
+@media(max-width: 600px) {
+  .topbar { padding: 10px 5%; }
+  .navbar { padding: 17px 5%; }
+  .brand { font-size: 25px; }
+  .navlinks { gap: 13px; font-size: 12px; }
+  .nav-button { display: none; }
+  .hero { min-height: 420px; padding: 45px 6%; background-position: center; }
+  .hero h1 { font-size: 45px; }
+  .section { padding: 43px 5%; }
   .services-grid { grid-template-columns: 1fr; }
+  .about { grid-template-columns: 1fr; padding: 25px 5%; }
+  .about-image { height: 220px; }
+  .motto { grid-column: auto; }
+  .footer { flex-direction: column; }
 }
 </style>
 </head>
 
 <body>
 
-<header>
-  <div class="brand">
-    D<span>&</span>G ASSOCIATES
-    <small>TAX & FINANCIAL CONSULTANCY</small>
-  </div>
+<div class="topbar">
+  <span>⌖ Vadodara, Gujarat, India</span>
+  <span>TAXATION · ACCOUNTING · FINANCIAL CONSULTANCY</span>
+</div>
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#partners">Partners</a>
-    <a href="#contact">Contact</a>
+<header class="navbar">
+  <a href="index.html" class="brand">
+    D<span>&</span>G ASSOCIATES
+    <small>FINANCIAL & TAX CONSULTANCY</small>
+  </a>
+
+  <nav class="navlinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Our Services</a>
+    <a href="partners.html">Our Partners</a>
+    <a href="insights.html">Insights & Updates</a>
+    <a href="contact.html">Contact Us</a>
   </nav>
+
+  <a href="contact.html" class="nav-button">Get in Touch →</a>
 </header>
 
 <main>
 
-<section class="hero" id="home">
-  <div class="eyebrow">Welcome to D&G Associates</div>
-  <h1>Clarity in Finance. Confidence in Every Decision.</h1>
-  <p>
-    Professional taxation, accounting and financial consultancy
-    services designed to help individuals and businesses manage
-    their financial responsibilities with confidence.
-  </p>
-  <a class="btn" href="#contact">Get in Touch</a>
-</section>
-
-<section class="about" id="about">
-  <div class="section-title">
-    <h2>About Us</h2>
-    <p>Your financial matters deserve a thoughtful approach.</p>
-  </div>
-
-  <div class="about-content">
-    <p>
-      D&G Associates is a professional consultancy firm based
-      in Vadodara, Gujarat, focused on taxation, accounting
-      and financial services.
-    </p>
-    <p>
-      We aim to provide clear guidance, dependable support
-      and practical solutions to individuals and businesses
-      in managing their financial and compliance requirements.
-    </p>
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Independent Financial Consultancy</div>
+    <h1>A clearer perspective <span>on your finances.</span></h1>
+    <p>Thoughtful taxation, accounting and financial consultancy for individuals and businesses.</p>
+    <a href="services.html" class="primary-button">Explore Our Services →</a>
   </div>
 </section>
 
-<section id="services">
-  <div class="section-title">
-    <h2>Our Services</h2>
-    <p>Financial and compliance support under one roof.</p>
+<section class="section">
+  <div class="section-heading">
+    <div class="eyebrow">Our Services</div>
+    <h2>Financial services, thoughtfully delivered.</h2>
+    <p>Explore our areas of service across taxation, compliance, accounting and financial consultancy.</p>
   </div>
 
   <div class="services-grid">
-
-    <div class="service">
-      <div class="symbol">₹</div>
+    <div class="service-card">
+      <div class="service-icon">⚖</div>
+      <small>01 / TAXATION</small>
       <h3>Income Tax & ITR</h3>
       <p>Income tax return preparation and related tax consultancy.</p>
     </div>
 
-    <div class="service">
-      <div class="symbol">▦</div>
+    <div class="service-card">
+      <div class="service-icon">▤</div>
+      <small>02 / GST</small>
       <h3>GST Consultancy</h3>
       <p>GST registration, return filing and compliance assistance.</p>
     </div>
 
-    <div class="service">
-      <div class="symbol">%</div>
+    <div class="service-card">
+      <div class="service-icon">◇</div>
+      <small>03 / COMPLIANCE</small>
       <h3>TDS Compliance</h3>
-      <p>TDS-related assistance, return preparation and compliance support.</p>
+      <p>TDS-related assistance and compliance support.</p>
     </div>
 
-    <div class="service">
-      <div class="symbol">▤</div>
+    <div class="service-card">
+      <div class="service-icon">▦</div>
+      <small>04 / ACCOUNTING</small>
       <h3>Accounting & Bookkeeping</h3>
-      <p>Accounting records, bookkeeping and financial reporting support.</p>
+      <p>Accounting records and financial reporting support.</p>
     </div>
 
-    <div class="service">
-      <div class="symbol">✓</div>
+    <div class="service-card">
+      <div class="service-icon">⌕</div>
+      <small>05 / AUDIT</small>
       <h3>Tax Audit</h3>
       <p>Tax audit-related services, subject to applicable professional eligibility.</p>
     </div>
 
-    <div class="service">
-      <div class="symbol">↗</div>
+    <div class="service-card">
+      <div class="service-icon">↗</div>
+      <small>06 / ADVISORY</small>
       <h3>Financial Consultancy</h3>
-      <p>Practical financial guidance to support informed business decisions.</p>
+      <p>Practical financial guidance for individuals and businesses.</p>
     </div>
-
   </div>
 </section>
 
-<section class="partners" id="partners">
-  <div class="section-title">
-    <h2>Our Partners</h2>
-    <p>Experience and commitment at the heart of our firm.</p>
+<section class="about">
+  <img class="about-image"
+  src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+  alt="Professional office workspace">
+
+  <div class="about-copy">
+    <div class="eyebrow">About D&G Associates</div>
+    <h2>Professional support. A practical perspective.</h2>
+    <p>D&G Associates is a consultancy firm based in Vadodara, Gujarat, focused on taxation, accounting and financial consultancy services.</p>
+    <a href="about.html" class="text-link">Learn More →</a>
   </div>
-  <p class="partner-note">
-    D&G Associates is led by two partners. Details about
-    our partners and their professional backgrounds will
-    be shared here.
-  </p>
+
+  <div class="motto">
+    <div class="symbol">↗</div>
+    <h3>Clarity matters.</h3>
+    <p>In every financial decision.</p>
+  </div>
 </section>
 
-<section class="contact" id="contact">
-  <h2>Let's Connect</h2>
-  <p>Looking for assistance with taxation or accounting?</p>
-  <p>We would be happy to hear from you.</p>
-  <p><strong>Location:</strong> Vadodara, Gujarat, India</p>
-  <a class="btn" href="mailto:">Contact Our Office</a>
+<section class="partners">
+  <div class="section-heading">
+    <div class="eyebrow">Our People</div>
+    <h2>Built on experience and attention to detail.</h2>
+  </div>
+  <p>Meet the people behind D&G Associates and learn more about our approach to professional consultancy.</p>
+  <a href="partners.html" class="text-link">Meet Our Partners →</a>
+</section>
+
+<section class="contact">
+  <h2>Let's make your next step clearer.</h2>
+  <p>Connect with D&G Associates for assistance with your financial and taxation requirements.</p>
+  <a href="contact.html" class="primary-button">Get in Touch →</a>
 </section>
 
 </main>
 
-<footer>
-  <p>© 2026 D&G Associates. All Rights Reserved.</p>
-  <p>Vadodara, Gujarat, India</p>
-  <p>Website information is general in nature and does not constitute professional advice.</p>
+<footer class="footer">
+  <div><strong>D&G ASSOCIATES</strong><br>Financial & Tax Consultancy</div>
+  <div>Vadodara, Gujarat, India</div>
+  <div>© 2026 D&G Associates. All rights reserved.</div>
 </footer>
 
 </body>
