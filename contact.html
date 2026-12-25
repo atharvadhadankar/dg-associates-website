@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Contact Us | D&G Associates</title>
-<meta name="description" content="Contact D&G Associates, Vadodara, Gujarat for professional tax and accounting enquiries.">
+<meta name="description" content="Contact D&G Associates in Vadodara, Gujarat for professional enquiries.">
 
 <style>
 :root {
@@ -37,6 +37,8 @@ a {
   text-decoration: none;
   color: inherit;
 }
+
+/* HEADER */
 
 header {
   background: white;
@@ -81,6 +83,8 @@ nav a.active {
   color: var(--green);
 }
 
+/* HERO */
+
 .hero {
   background: var(--purple);
   color: white;
@@ -109,6 +113,8 @@ nav a.active {
   margin: auto;
   font-size: 15px;
 }
+
+/* CONTACT SECTION */
 
 .section {
   max-width: 1120px;
@@ -178,7 +184,7 @@ nav a.active {
 
 .action {
   display: inline-block;
-  padding: 9px 17px;
+  padding: 10px 18px;
   background: var(--green);
   color: white;
   font-size: 12px;
@@ -192,6 +198,8 @@ nav a.active {
 .action:hover {
   opacity: .85;
 }
+
+/* EMAIL */
 
 .email-card {
   grid-column: 1 / -1;
@@ -215,6 +223,8 @@ nav a.active {
   margin-top: 10px;
   overflow-wrap: anywhere;
 }
+
+/* OFFICE LOCATION */
 
 .office-section {
   background: white;
@@ -243,12 +253,33 @@ nav a.active {
   margin-top: 18px;
 }
 
+.map-preview {
+  margin-top: 28px;
+  padding: 35px 20px;
+  background: #f0ede7;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.map-preview h4 {
+  font-family: Georgia, serif;
+  color: var(--purple);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.map-preview p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
 .map-link {
   display: inline-block;
   margin-top: 20px;
   background: var(--green);
   color: white;
-  padding: 12px 20px;
+  padding: 12px 22px;
   font-size: 13px;
   font-weight: bold;
 }
@@ -257,12 +288,7 @@ nav a.active {
   opacity: .85;
 }
 
-.map-frame {
-  margin-top: 25px;
-  width: 100%;
-  height: 330px;
-  border: 0;
-}
+/* ENQUIRY FORM */
 
 .form-section {
   background: #f0ede7;
@@ -308,7 +334,7 @@ select {
   width: 100%;
   padding: 13px;
   border: 1px solid var(--border);
-  background: #fff;
+  background: white;
   font-family: inherit;
   font-size: 14px;
   color: var(--text);
@@ -335,6 +361,8 @@ textarea {
   margin-top: 12px;
 }
 
+/* FOOTER */
+
 footer {
   background: var(--purple);
   color: white;
@@ -347,7 +375,10 @@ footer p {
   color: #d6ced9;
 }
 
+/* MOBILE RESPONSIVENESS */
+
 @media(max-width:700px) {
+
   .nav {
     justify-content: center;
     text-align: center;
@@ -387,9 +418,14 @@ footer p {
 
 <body>
 
+<!-- HEADER -->
+
 <header>
   <div class="nav">
-    <a class="brand" href="index.html">D<span>&</span>G ASSOCIATES</a>
+
+    <a class="brand" href="index.html">
+      D<span>&</span>G ASSOCIATES
+    </a>
 
     <nav>
       <a href="index.html">Home</a>
@@ -399,14 +435,26 @@ footer p {
       <a href="insights.html">Insights</a>
       <a class="active" href="contact.html">Contact</a>
     </nav>
+
   </div>
 </header>
 
+<!-- HERO -->
+
 <section class="hero">
+
   <div class="eyebrow">Let's Connect</div>
+
   <h1>Contact Us</h1>
-  <p>Have a question or need professional assistance? Get in touch with the team at D&G Associates.</p>
+
+  <p>
+    Have a question or need professional assistance?
+    Get in touch with the team at D&G Associates.
+  </p>
+
 </section>
+
+<!-- CONTACT DETAILS -->
 
 <section class="section">
 
@@ -417,58 +465,83 @@ footer p {
 
   <div class="contact-grid">
 
-    <!-- Partner One -->
+    <!-- PARTNER ONE -->
 
     <div class="contact-card">
+
       <h3>Dhananjay Dhadankar</h3>
+
       <div class="role">Partner</div>
 
-      <div class="contact-number">+91 76001 19907</div>
+      <div class="contact-number">
+        +91 76001 19907
+      </div>
 
       <div class="actions">
-        <a class="action" href="tel:+917600119907">Call Now</a>
+
+        <a class="action" href="tel:+917600119907">
+          Call Now
+        </a>
 
         <a class="action secondary"
            href="https://wa.me/917600119907"
-           target="_blank" rel="noopener">
+           target="_blank"
+           rel="noopener">
           WhatsApp
         </a>
+
       </div>
+
     </div>
 
-    <!-- Partner Two -->
+    <!-- PARTNER TWO -->
 
     <div class="contact-card">
+
       <h3>Dharmesh Gandhi</h3>
+
       <div class="role">Partner</div>
 
-      <div class="contact-number">+91 98982 77965</div>
+      <div class="contact-number">
+        +91 98982 77965
+      </div>
 
       <div class="actions">
-        <a class="action" href="tel:+919898277965">Call Now</a>
+
+        <a class="action" href="tel:+919898277965">
+          Call Now
+        </a>
 
         <a class="action secondary"
            href="https://wa.me/919898277965"
-           target="_blank" rel="noopener">
+           target="_blank"
+           rel="noopener">
           WhatsApp
         </a>
+
       </div>
+
     </div>
 
-    <!-- Official Email -->
+    <!-- OFFICIAL EMAIL -->
 
     <div class="email-card">
+
       <h3>Write to Us</h3>
-      <p>For general enquiries and communication:</p>
+
+      <p>
+        For general enquiries and communication:
+      </p>
 
       <a href="mailto:dngassociates@gmail.com">
         dngassociates@gmail.com
       </a>
+
     </div>
 
   </div>
 
-  <!-- Office Address -->
+  <!-- OFFICE ADDRESS -->
 
   <div class="office-section">
 
@@ -486,35 +559,40 @@ footer p {
     </p>
 
     <div class="actions">
-      <a class="action"
-         href="tel:+912652414288">
+
+      <a class="action" href="tel:+912652414288">
         Call Office
       </a>
 
-      <a class="map-link"
-         href="https://www.google.com/maps/search/?api=1&query=212%2C%20Tower%20A%2C%20Kunj%20Plaza%2C%20J.N.%20Marg%2C%20Vadodara%20390001"
-         target="_blank" rel="noopener">
-        Get Directions
-      </a>
     </div>
 
-    <iframe
-      class="map-frame"
-      src="https://maps.google.com/maps?q=Kunj%20Plaza%2C%20J.N.%20Marg%2C%20Vadodara%20390001&t=&z=16&ie=UTF8&iwloc=&output=embed"
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"
-      title="Map showing Kunj Plaza, Vadodara">
-    </iframe>
+    <!-- GOOGLE MAPS LINK -->
 
-    <p style="font-size:11px; margin-top:8px;">
-      Please verify the exact office pin before visiting.
-    </p>
+    <div class="map-preview">
+
+      <h4>Find Our Office</h4>
+
+      <p>
+        Visit D&G Associates at Kunj Plaza,
+        J.N. Marg, Vadodara.
+      </p>
+
+      <a class="map-link"
+         href="https://www.google.com/maps/search/?api=1&query=212%2C%20Tower%20A%2C%20Kunj%20Plaza%2C%20Near%20Polo%20Club%2C%20Vadodara%20390001"
+         target="_blank"
+         rel="noopener">
+
+        Open Location in Google Maps
+
+      </a>
+
+    </div>
 
   </div>
 
 </section>
 
-<!-- Enquiry Form -->
+<!-- ENQUIRY FORM -->
 
 <section class="form-section">
 
@@ -522,35 +600,44 @@ footer p {
 
     <h2>Send an Enquiry</h2>
 
-    <p>Tell us a little about what you need assistance with.</p>
+    <p>
+      Tell us a little about what you need assistance with.
+    </p>
 
     <form action="mailto:dngassociates@gmail.com"
           method="post"
           enctype="text/plain">
 
       <label for="name">Your Name</label>
-      <input type="text"
-             id="name"
-             name="Name"
-             placeholder="Enter your full name"
-             required>
+
+      <input
+        type="text"
+        id="name"
+        name="Name"
+        placeholder="Enter your full name"
+        required>
 
       <label for="phone">Contact Number</label>
-      <input type="tel"
-             id="phone"
-             name="Phone"
-             placeholder="Enter your contact number"
-             required>
+
+      <input
+        type="tel"
+        id="phone"
+        name="Phone"
+        placeholder="Enter your contact number"
+        required>
 
       <label for="email">Email Address</label>
-      <input type="email"
-             id="email"
-             name="Email"
-             placeholder="Enter your email address">
+
+      <input
+        type="email"
+        id="email"
+        name="Email"
+        placeholder="Enter your email address">
 
       <label for="service">Nature of Enquiry</label>
 
       <select id="service" name="Enquiry">
+
         <option value="">Select a service</option>
         <option>Income Tax / ITR</option>
         <option>GST</option>
@@ -559,14 +646,17 @@ footer p {
         <option>Tax Audit</option>
         <option>Financial Consultancy</option>
         <option>Other Enquiry</option>
+
       </select>
 
       <label for="message">Your Message</label>
 
-      <textarea id="message"
-                name="Message"
-                rows="5"
-                placeholder="How can we help you?"></textarea>
+      <textarea
+        id="message"
+        name="Message"
+        rows="5"
+        placeholder="How can we help you?">
+      </textarea>
 
       <button class="submit" type="submit">
         Send Enquiry
@@ -585,10 +675,16 @@ footer p {
 
 </section>
 
+<!-- FOOTER -->
+
 <footer>
+
   <strong>D&G ASSOCIATES</strong>
+
   <p>Vadodara, Gujarat, India</p>
+
   <p>© 2026 D&G Associates. All rights reserved.</p>
+
 </footer>
 
 </body>
