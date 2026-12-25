@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | D&G Associates</title>
+<meta name="description" content="Explore taxation, GST, TDS, accounting and financial consultancy services offered by D&G Associates in Vadodara.">
+
+<style>
+:root {
+  --purple:#302238;
+  --green:#285337;
+  --green-light:#a9c89a;
+  --cream:#faf8f4;
+  --white:#fff;
+  --text:#302638;
+  --muted:#706875;
+  --border:#e5dfd9;
+}
+* {margin:0;padding:0;box-sizing:border-box;}
+html {scroll-behavior:smooth;}
+body {
+  font-family:Arial,sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.7;
+}
+a {text-decoration:none;color:inherit;}
+
+.topbar {
+  background:var(--purple);
+  color:white;
+  padding:9px 7%;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+  font-size:12px;
+}
+.navbar {
+  background:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:22px;
+  flex-wrap:wrap;
+  border-bottom:1px solid var(--border);
+}
+.brand {
+  font-family:Georgia,serif;
+  color:var(--purple);
+  font-size:30px;
+  font-weight:bold;
+  white-space:nowrap;
+  line-height:1.1;
+}
+.brand span {color:var(--green);}
+.brand small {
+  display:block;
+  font-family:Arial,sans-serif;
+  font-size:9px;
+  letter-spacing:3px;
+  text-align:center;
+  margin-top:6px;
+}
+.navlinks {
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  font-family:Georgia,serif;
+  font-size:14px;
+}
+.navlinks a:hover {color:var(--green);}
+.nav-button {
+  background:var(--green);
+  color:white;
+  padding:11px 18px;
+  border-radius:4px;
+  font-size:13px;
+}
+
+.hero {
+  padding:85px 8%;
+  color:white;
+  background:
+  linear-gradient(90deg,rgba(37,27,44,.97),rgba(48,34,56,.82)),
+  url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85") center/cover;
+}
+.eyebrow {
+  color:var(--green-light);
+  font-size:12px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  font-weight:bold;
+  margin-bottom:13px;
+}
+.hero h1 {
+  font-family:Georgia,serif;
+  font-weight:normal;
+  font-size:clamp(40px,6vw,62px);
+  line-height:1.15;
+  max-width:750px;
+}
+.hero p {
+  color:#eee9f0;
+  max-width:620px;
+  margin-top:18px;
+}
+
+.intro {
+  padding:55px 8%;
+  text-align:center;
+}
+.intro h2 {
+  font-family:Georgia,serif;
+  font-size:34px;
+  color:var(--purple);
+  font-weight:normal;
+}
+.intro p {
+  max-width:720px;
+  margin:12px auto;
+  color:var(--muted);
+}
+
+.services {
+  padding:20px 7% 75px;
+}
+.service-list {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+.service-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:6px;
+  padding:30px;
+  display:flex;
+  gap:20px;
+  transition:.2s;
+}
+.service-card:hover {
+  transform:translateY(-4px);
+  border-color:var(--green);
+}
+.icon {
+  color:var(--green);
+  font-size:32px;
+  min-width:38px;
+}
+.number {
+  color:var(--green);
+  font-size:10px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+.service-card h2 {
+  color:var(--purple);
+  font-family:Georgia,serif;
+  font-size:23px;
+  font-weight:normal;
+  margin:6px 0 10px;
+}
+.service-card p {
+  color:var(--muted);
+  font-size:14px;
+}
+.service-card ul {
+  color:var(--muted);
+  font-size:13px;
+  padding-left:18px;
+  margin-top:12px;
+}
+.note {
+  margin-top:25px;
+  padding:18px;
+  background:#edf1e9;
+  border-left:4px solid var(--green);
+  color:#455346;
+  font-size:13px;
+}
+
+.closing {
+  background:var(--purple);
+  color:white;
+  text-align:center;
+  padding:60px 8%;
+}
+.closing h2 {
+  font-family:Georgia,serif;
+  font-size:35px;
+  font-weight:normal;
+}
+.closing p {
+  color:#e7dfea;
+  margin:12px auto 23px;
+  max-width:600px;
+}
+.button {
+  display:inline-block;
+  background:var(--green-light);
+  color:var(--purple);
+  padding:12px 23px;
+  font-weight:bold;
+  border-radius:3px;
+  font-size:13px;
+}
+.footer {
+  background:#211728;
+  color:#e8e1e9;
+  padding:28px 7%;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:18px;
+  font-size:12px;
+}
+.footer strong {color:white;}
+
+@media(max-width:750px) {
+  .service-list {grid-template-columns:1fr;}
+}
+@media(max-width:600px) {
+  .navbar {padding:18px 5%;}
+  .brand {font-size:25px;}
+  .navlinks {gap:12px;font-size:12px;}
+  .nav-button {display:none;}
+  .hero {padding:65px 6%;}
+  .intro {padding:45px 6%;}
+  .services {padding:15px 5% 50px;}
+  .service-card {padding:22px 17px;gap:12px;}
+  .footer {flex-direction:column;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span>⌖ Vadodara, Gujarat, India</span>
+  <span>TAXATION · ACCOUNTING · FINANCIAL CONSULTANCY</span>
+</div>
+
+<header class="navbar">
+  <a href="index.html" class="brand">
+    D<span>&</span>G ASSOCIATES
+    <small>FINANCIAL & TAX CONSULTANCY</small>
+  </a>
+  <nav class="navlinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Our Services</a>
+    <a href="partners.html">Our Partners</a>
+    <a href="insights.html">Insights & Updates</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+  <a href="contact.html" class="nav-button">Get in Touch →</a>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow">What We Do</div>
+  <h1>Professional services for your financial requirements.</h1>
+  <p>
+    Explore our areas of taxation, compliance, accounting
+    and financial consultancy.
+  </p>
+</section>
+
+<section class="intro">
+  <div class="eyebrow" style="color:#285337">Our Expertise</div>
+  <h2>Financial services, thoughtfully delivered.</h2>
+  <p>
+    We aim to provide practical assistance to individuals
+    and businesses across their financial and taxation
+    requirements.
+  </p>
+</section>
+
+<section class="services">
+<div class="service-list">
+
+  <article class="service-card">
+    <div class="icon">⚖</div>
+    <div>
+      <div class="number">01 / TAXATION</div>
+      <h2>Income Tax & ITR</h2>
+      <p>
+        Assistance with income tax return preparation
+        and related taxation requirements.
+      </p>
+      <ul>
+        <li>Income tax return preparation</li>
+        <li>Tax-related documentation assistance</li>
+        <li>General taxation consultancy</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="service-card">
+    <div class="icon">▤</div>
+    <div>
+      <div class="number">02 / GST</div>
+      <h2>GST Consultancy</h2>
+      <p>
+        Support with GST-related registration,
+        return filing and compliance requirements.
+      </p>
+      <ul>
+        <li>GST registration assistance</li>
+        <li>GST return filing</li>
+        <li>GST compliance support</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="service-card">
+    <div class="icon">◇</div>
+    <div>
+      <div class="number">03 / COMPLIANCE</div>
+      <h2>TDS Compliance</h2>
+      <p>
+        Assistance with tax deduction at source
+        and related compliance processes.
+      </p>
+      <ul>
+        <li>TDS return assistance</li>
+        <li>TDS documentation</li>
+        <li>Compliance-related support</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="service-card">
+    <div class="icon">▦</div>
+    <div>
+      <div class="number">04 / ACCOUNTING</div>
+      <h2>Accounting & Bookkeeping</h2>
+      <p>
+        Organised accounting support for business
+        records and financial information.
+      </p>
+      <ul>
+        <li>Bookkeeping assistance</li>
+        <li>Accounting records</li>
+        <li>Financial reporting support</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="service-card">
+    <div class="icon">⌕</div>
+    <div>
+      <div class="number">05 / AUDIT</div>
+      <h2>Tax Audit</h2>
+      <p>
+        Tax audit-related assistance and coordination,
+        subject to applicable professional eligibility.
+      </p>
+      <ul>
+        <li>Relevant record preparation</li>
+        <li>Documentation assistance</li>
+        <li>Audit-related coordination</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="service-card">
+    <div class="icon">↗</div>
+    <div>
+      <div class="number">06 / ADVISORY</div>
+      <h2>Financial Consultancy</h2>
+      <p>
+        Practical financial guidance based on
+        individual and business requirements.
+      </p>
+      <ul>
+        <li>Financial information and guidance</li>
+        <li>Business financial support</li>
+        <li>General financial consultancy</li>
+      </ul>
+    </div>
+  </article>
+
+</div>
+
+<div class="note">
+  <strong>Professional scope:</strong> Services involving
+  regulated professional certifications, attestations or
+  statutory audit responsibilities will be undertaken
+  only where applicable legal eligibility and authorisation
+  requirements are satisfied.
+</div>
+</section>
+
+<section class="closing">
+  <h2>Looking for the right support?</h2>
+  <p>
+    Tell us about your requirements and connect with
+    D&G Associates.
+  </p>
+  <a href="contact.html" class="button">Get in Touch →</a>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div><strong>D&G ASSOCIATES</strong><br>Financial & Tax Consultancy</div>
+  <div>Vadodara, Gujarat, India</div>
+  <div>© 2026 D&G Associates. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
