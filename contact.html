@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | D&G Associates</title>
+<meta name="description" content="Contact D&G Associates in Vadodara, Gujarat for professional tax and accounting enquiries.">
+
+<style>
+:root {
+  --purple: #302238;
+  --green: #285337;
+  --green-light: #a9c89a;
+  --cream: #faf8f4;
+  --white: #fff;
+  --text: #302638;
+  --muted: #706875;
+  --border: #e5dfd9;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+}
+a { text-decoration: none; color: inherit; }
+
+header {
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+.nav {
+  max-width: 1180px;
+  margin: auto;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--purple);
+  letter-spacing: 1px;
+}
+.brand span { color: var(--green); }
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a {
+  font-size: 13px;
+  color: var(--muted);
+}
+nav a:hover, nav a.active { color: var(--green); }
+
+.hero {
+  background: var(--purple);
+  color: white;
+  text-align: center;
+  padding: 75px 6%;
+}
+.eyebrow {
+  color: var(--green-light);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 6vw, 58px);
+  font-weight: 400;
+  margin: 12px 0;
+}
+.hero p {
+  color: #e3dce6;
+  max-width: 620px;
+  margin: auto;
+  font-size: 15px;
+}
+
+.section {
+  max-width: 1120px;
+  margin: auto;
+  padding: 75px 6%;
+}
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.heading h2 {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  color: var(--purple);
+  font-weight: 400;
+}
+.heading p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+.contact-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 28px;
+}
+.contact-card h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  color: var(--purple);
+  margin-bottom: 5px;
+}
+.contact-card .role {
+  color: var(--green);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+.contact-number {
+  font-size: 19px;
+  font-weight: bold;
+  margin-bottom: 18px;
+  color: var(--text);
+}
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.action {
+  display: inline-block;
+  padding: 9px 17px;
+  background: var(--green);
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+.action.secondary {
+  background: var(--purple);
+}
+.action:hover { opacity: .85; }
+
+.email-card {
+  grid-column: 1 / -1;
+  background: #f0ede7;
+  border: 1px solid var(--border);
+  padding: 30px;
+  text-align: center;
+}
+.email-card h3 {
+  font-family: Georgia, serif;
+  color: var(--purple);
+  font-size: 25px;
+  font-weight: 400;
+}
+.email-card a {
+  display: inline-block;
+  color: var(--green);
+  font-weight: bold;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+
+.location {
+  background: white;
+  padding: 35px;
+  border: 1px solid var(--border);
+  text-align: center;
+  margin-top: 28px;
+}
+.location h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  color: var(--purple);
+  font-weight: 400;
+}
+.location p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+.location a {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--green);
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.form-section {
+  background: #f0ede7;
+  padding: 70px 6%;
+}
+.form-container {
+  max-width: 720px;
+  margin: auto;
+}
+.form-container h2 {
+  font-family: Georgia, serif;
+  color: var(--purple);
+  font-size: 35px;
+  font-weight: 400;
+  text-align: center;
+}
+.form-container > p {
+  text-align: center;
+  color: var(--muted);
+  margin: 8px 0 30px;
+  font-size: 14px;
+}
+form {
+  background: white;
+  padding: 30px;
+  border: 1px solid var(--border);
+}
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 15px 0 6px;
+}
+input, textarea, select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  background: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+}
+textarea { resize: vertical; }
+.submit {
+  margin-top: 20px;
+  border: 0;
+  background: var(--purple);
+  color: white;
+  padding: 14px 25px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.form-note {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+footer {
+  background: var(--purple);
+  color: white;
+  padding: 35px 7%;
+  text-align: center;
+  font-size: 13px;
+}
+footer p { color: #d6ced9; }
+
+@media(max-width:700px) {
+  .nav { justify-content: center; text-align: center; }
+  nav { justify-content: center; gap: 14px; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .email-card { grid-column: auto; }
+  .section { padding: 55px 6%; }
+  .contact-card { padding: 24px; }
+  form { padding: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">D<span>&</span>G ASSOCIATES</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="partners.html">Partners</a>
+      <a href="insights.html">Insights</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">Let's Connect</div>
+  <h1>Contact Us</h1>
+  <p>Have a question or need professional assistance? Get in touch with the team at D&G Associates.</p>
+</section>
+
+<section class="section">
+
+  <div class="heading">
+    <h2>Get in Touch</h2>
+    <p>Reach out to our partners directly.</p>
+  </div>
+
+  <div class="contact-grid">
+
+    <div class="contact-card">
+      <h3>Dhananjay Dhadankar</h3>
+      <div class="role">Partner</div>
+      <div class="contact-number">+91 76001 19907</div>
+      <div class="actions">
+        <a class="action" href="tel:+917600119907">Call Now</a>
+        <a class="action secondary" href="https://wa.me/917600119907" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <h3>Dharmesh Gandhi</h3>
+      <div class="role">Partner</div>
+      <div class="contact-number">+91 98982 77965</div>
+      <div class="actions">
+        <a class="action" href="tel:+919898277965">Call Now</a>
+        <a class="action secondary" href="https://wa.me/919898277965" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="email-card">
+      <h3>Write to Us</h3>
+      <p>For general enquiries and communication:</p>
+      <a href="mailto:dngassociates@gmail.com">dngassociates@gmail.com</a>
+    </div>
+
+  </div>
+
+  <div class="location">
+    <h3>Our Location</h3>
+    <p>Vadodara, Gujarat, India</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Vadodara%2C%20Gujarat%2C%20India" target="_blank" rel="noopener">View Vadodara on Google Maps →</a>
+    <p style="font-size:12px;">Our complete office address will be added here once confirmed.</p>
+  </div>
+
+</section>
+
+<section class="form-section">
+  <div class="form-container">
+    <h2>Send an Enquiry</h2>
+    <p>Tell us a little about what you need assistance with.</p>
+
+    <form action="mailto:dngassociates@gmail.com" method="post" enctype="text/plain">
+
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="Name" placeholder="Enter your full name" required>
+
+      <label for="phone">Contact Number</label>
+      <input type="tel" id="phone" name="Phone" placeholder="Enter your contact number" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="Email" placeholder="Enter your email address">
+
+      <label for="service">Nature of Enquiry</label>
+      <select id="service" name="Enquiry">
+        <option value="">Select a service</option>
+        <option>Income Tax / ITR</option>
+        <option>GST</option>
+        <option>TDS</option>
+        <option>Accounting</option>
+        <option>Tax Audit</option>
+        <option>Financial Consultancy</option>
+        <option>Other Enquiry</option>
+      </select>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" name="Message" rows="5" placeholder="How can we help you?"></textarea>
+
+      <button class="submit" type="submit">Send Enquiry</button>
+
+      <p class="form-note">
+        This is a temporary email-based form. It requires a compatible
+        email application and is not yet connected to a secure enquiry
+        management system. Please do not submit confidential financial
+        documents or sensitive personal information through this form.
+      </p>
+
+    </form>
+  </div>
+</section>
+
+<footer>
+  <strong>D&G ASSOCIATES</strong>
+  <p>Vadodara, Gujarat, India</p>
+  <p>© 2026 D&G Associates. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
