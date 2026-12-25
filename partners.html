@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Partners | D&G Associates</title>
+<meta name="description" content="Meet the partners of D&G Associates, Vadodara.">
+<style>
+:root {
+  --purple: #302238;
+  --green: #285337;
+  --green-light: #a9c89a;
+  --cream: #faf8f4;
+  --white: #fff;
+  --text: #302638;
+  --muted: #706875;
+  --border: #e5dfd9;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.7;
+}
+a { text-decoration: none; color: inherit; }
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+.nav {
+  max-width: 1180px;
+  margin: auto;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.brand {
+  color: var(--purple);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.brand span { color: var(--green); }
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a {
+  font-size: 13px;
+  color: var(--muted);
+}
+nav a:hover, nav a.active { color: var(--green); }
+.hero {
+  background: var(--purple);
+  color: white;
+  padding: 85px 7%;
+  text-align: center;
+}
+.eyebrow {
+  color: var(--green-light);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 6vw, 60px);
+  font-weight: 400;
+  margin: 15px 0;
+}
+.hero p {
+  color: #e3dce6;
+  max-width: 620px;
+  margin: auto;
+  font-size: 15px;
+}
+.section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 75px 6%;
+}
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+.section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--purple);
+  margin-bottom: 10px;
+}
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+.partner-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 38px 30px;
+  text-align: center;
+  transition: transform .25s, box-shadow .25s;
+}
+.partner-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(48,34,56,.08);
+}
+.initials {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: var(--purple);
+  color: var(--green-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  border: 5px solid #eee9e3;
+}
+.partner-card:nth-child(2) .initials {
+  background: var(--green);
+  color: white;
+}
+.partner-card h3 {
+  font-family: Georgia, serif;
+  color: var(--purple);
+  font-size: 25px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+.role {
+  color: var(--green);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+.profile-note {
+  max-width: 700px;
+  margin: 45px auto 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+.statement {
+  background: #f0ede7;
+  text-align: center;
+  padding: 65px 7%;
+}
+.statement h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: var(--purple);
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+.statement p {
+  max-width: 650px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 14px;
+}
+footer {
+  background: var(--purple);
+  color: white;
+  padding: 35px 7%;
+  text-align: center;
+  font-size: 13px;
+}
+footer p { color: #d6ced9; }
+@media(max-width:700px) {
+  .nav { justify-content: center; text-align: center; }
+  nav { justify-content: center; gap: 14px; }
+  .hero { padding: 65px 6%; }
+  .partner-grid { grid-template-columns: 1fr; }
+  .section { padding: 55px 6%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">D<span>&</span>G ASSOCIATES</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a class="active" href="partners.html">Partners</a>
+      <a href="insights.html">Insights</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">The People Behind The Firm</div>
+  <h1>Our Partners</h1>
+  <p>Meet the partners of D&G Associates, bringing people and professional services together with a focus on trust and responsibility.</p>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <h2>Meet Our Partners</h2>
+    <p>The people associated with the vision of D&G Associates.</p>
+  </div>
+
+  <div class="partner-grid">
+
+    <div class="partner-card">
+      <div class="initials">DD</div>
+      <h3>Dhananjay Dhadankar</h3>
+      <div class="role">Partner</div>
+    </div>
+
+    <div class="partner-card">
+      <div class="initials">DG</div>
+      <h3>Dharmesh Gandhi</h3>
+      <div class="role">Partner</div>
+    </div>
+
+  </div>
+
+  <p class="profile-note">
+    Further partner profiles, including photographs and professional
+    backgrounds, can be added as the information is confirmed.
+  </p>
+</section>
+
+<section class="statement">
+  <h2>Built on Trust. Focused on People.</h2>
+  <p>At D&G Associates, we believe that professional relationships are built through clear communication, attention to detail and a commitment to responsible service.</p>
+</section>
+
+<footer>
+  <strong>D&G ASSOCIATES</strong>
+  <p>Vadodara, Gujarat, India</p>
+  <p>© 2026 D&G Associates. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
