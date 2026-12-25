@@ -1,0 +1,44 @@
+
+content:
+  - name: articles
+    label: Insights Articles
+    type: file
+    path: data/articles.json
+    list: true
+    fields:
+      - name: title
+        type: string
+        label: Article Title
+        required: true
+
+      - name: category
+        type: select
+        label: Category
+        options:
+          values:
+            - Income Tax
+            - GST
+            - TDS
+            - Accounting
+            - Finance
+            - Business Updates
+
+      - name: date
+        type: date
+        label: Publication Date
+
+      - name: image
+        type: string
+        label: Image URL
+
+      - name: summary
+        type: text
+        label: Short Description
+
+      - name: body
+        type: rich-text
+        label: Article Content
+
+      - name: published
+        type: boolean
+        label: Publish Article
