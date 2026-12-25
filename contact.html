@@ -56,15 +56,24 @@ header {
   flex-wrap: wrap;
 }
 
-.brand {
-  font-size: 25px;
-  font-weight: bold;
+  .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   color: var(--purple);
-  letter-spacing: 1px;
+  text-decoration: none;
 }
 
-.brand span {
-  color: var(--green);
+.brand img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
 }
 
 nav {
@@ -424,7 +433,8 @@ footer p {
   <div class="nav">
 
     <a class="brand" href="index.html">
-      D<span>&</span>G ASSOCIATES
+  <img src="dg_associates_logo.png" alt="D&G Associates Logo">
+  <span class="brand-name">D&G ASSOCIATES</span>
     </a>
 
     <nav>
